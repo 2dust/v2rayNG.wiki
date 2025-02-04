@@ -22,7 +22,7 @@ For a deeper understanding of the DNS handling, see:
 Some apps support socks proxy, for example [Firefox Nightly](https://play.google.com/store/apps/details?id=org.mozilla.fenix).
 You can follow this [guide](https://mullvad.net/en/help/socks5-proxy/#get-started) to enable proxy for it.
 
-* HTTP proxy **127.0.0.1:10809**  
+* HTTP proxy **127.0.0.1:10808**  
 A system wide HTTP proxy can be configured in [WIFI settings](https://www.howtogeek.com/295048/how-to-configure-a-proxy-server-on-android/). 
 It will work for most apps like Chrome or Youtube. Proxy setting needs be to turned off when v2rayNG is not running.
 
